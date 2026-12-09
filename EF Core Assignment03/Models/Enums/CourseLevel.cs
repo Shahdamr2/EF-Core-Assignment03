@@ -4,7 +4,7 @@ using System.Text;
 
 namespace EF_Core_Assignment03.Models.Enums
 {
-    internal enum CourseLevel
+    public enum CourseLevel
     {
         Beginner,
         Intermediate,
